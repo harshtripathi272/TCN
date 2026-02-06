@@ -1,0 +1,7 @@
+Epochs,Best ever for all nodes Layer .fc1,Best current for all nodes Layer .fc1,Best ever for all nodes Layer .fc2,Best current for all nodes Layer .fc2,Best ever for all nodes Layer .fc_out,Best current for all nodes Layer .fc_out
+0,1.4929496501281392e-05,,,,,
+1,2.605347617645748e-05,,,,,
+0,,,2.9025975891272537e-05,,,
+1,,,4.0975643059937283e-05,,,
+0,,,,,6.2188637457438745e-06,
+1,,,,,4.841709596803412e-06,
