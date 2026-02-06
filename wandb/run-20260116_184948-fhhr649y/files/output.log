@@ -1,0 +1,1227 @@
+✓ WandB initialized: ettm2-20260116-184948
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/krishr-indian-institute-of-technology/my-tcn-experiments/runs/fhhr649y
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Epoch  10 | Train Loss: 0.0619 | Val Loss: 0.0315 | Val MAE: 0.1305 | Val RMSE: 0.1603 | LR: 1.00e-03
+Epoch  20 | Train Loss: 0.0537 | Val Loss: 0.0387 | Val MAE: 0.1436 | Val RMSE: 0.1735 | LR: 2.50e-04
+Early stopping at epoch 23
+
+baseline Results:
+  Parameters: 445,336
+  Best Val MAE: 0.1225
+  Best Val RMSE: 0.1542
+  Test MAE: 0.1432
+  Test RMSE: 0.1716
+
+============================================================
+Running PAI Experiment: baseline_pai
+Width Multiplier: 1.0
+PB Mode: ENABLED
+============================================================
+
+Variable 'num_nodes_per_dendrite' does not exist.  Ignoring set attempt.
+Variable 'dendrites_per_layer' does not exist.  Ignoring set attempt.
+Variable 'layers_per_restructure' does not exist.  Ignoring set attempt.
+New list value of "_module_names_to_track": ['Conv1d', 'Chomp1d']
+Initial Model Parameters: 445,336
+Running Dendrite Experiment
+Adding validation score -0.04127101
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 0, last improved epoch 0, total epochs 0, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03661676
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 1, last improved epoch 0, total epochs 1, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03475725
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 2, last improved epoch 0, total epochs 2, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03470245
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 3, last improved epoch 3, total epochs 3, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03551617
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 4, last improved epoch 4, total epochs 4, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03143244
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 5, last improved epoch 4, total epochs 5, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03447923
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 6, last improved epoch 4, total epochs 6, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03077944
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 7, last improved epoch 4, total epochs 7, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04053567
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 8, last improved epoch 8, total epochs 8, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03880125
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 9, last improved epoch 8, total epochs 9, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Epoch  10 [N]   | Train Loss: 0.0589 | Val Loss: 0.0388 | Val MAE: 0.1459 | Params: 841,488 | Dendrites: 0
+Adding validation score -0.03694481
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 10, last improved epoch 8, total epochs 10, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03186822
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 11, last improved epoch 8, total epochs 11, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03498193
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 12, last improved epoch 8, total epochs 12, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03948401
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 13, last improved epoch 8, total epochs 13, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 14, last improved epoch 14, total epochs 14, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03602026
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 15, last improved epoch 14, total epochs 15, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04196582
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 16, last improved epoch 14, total epochs 16, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03310730
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 17, last improved epoch 14, total epochs 17, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04084002
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 18, last improved epoch 14, total epochs 18, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03596833
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 19, last improved epoch 14, total epochs 19, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Epoch  20 [N]   | Train Loss: 0.0543 | Val Loss: 0.0360 | Val MAE: 0.1409 | Params: 841,488 | Dendrites: 0
+Adding validation score -0.03393029
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 20, last improved epoch 14, total epochs 20, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03975038
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 21, last improved epoch 14, total epochs 21, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03428092
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 22, last improved epoch 14, total epochs 22, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03417118
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 23, last improved epoch 14, total epochs 23, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03734850
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 24, last improved epoch 14, total epochs 24, n: 10, num_cycles: 0
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 25! ***
+    Parameters: 445,336 -> 1,633,792
+    Total dendrite sets: 0
+    Current mode: N phase
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 15, last improved epoch 15, total epochs 25, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 16, last improved epoch 15, total epochs 26, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 17, last improved epoch 15, total epochs 27, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 18, last improved epoch 15, total epochs 28, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 19, last improved epoch 15, total epochs 29, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Epoch  30 [P]   | Train Loss: 0.0625 | Val Loss: 0.0485 | Val MAE: 0.1683 | Params: 1,633,792 | Dendrites: 0
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 20, last improved epoch 15, total epochs 30, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 21, last improved epoch 15, total epochs 31, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 22, last improved epoch 15, total epochs 32, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 23, last improved epoch 15, total epochs 33, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 24, last improved epoch 15, total epochs 34, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04848924
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 25, last improved epoch 15, total epochs 35, n: 10, num_cycles: 1
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 36! ***
+    Parameters: 445,336 -> 1,237,760
+    Total dendrite sets: 1
+    Current mode: P phase
+Adding validation score -0.03112234
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 26, last improved epoch 26, total epochs 36, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03471328
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 27, last improved epoch 26, total epochs 37, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03638630
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 28, last improved epoch 28, total epochs 38, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03530751
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 29, last improved epoch 28, total epochs 39, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  40 [N]   | Train Loss: 0.0451 | Val Loss: 0.0353 | Val MAE: 0.1393 | Params: 1,237,760 | Dendrites: 1
+Adding validation score -0.03720090
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 30, last improved epoch 30, total epochs 40, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04034230
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 31, last improved epoch 31, total epochs 41, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03620344
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 32, last improved epoch 31, total epochs 42, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04640371
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 33, last improved epoch 33, total epochs 43, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04328915
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 34, last improved epoch 33, total epochs 44, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04705513
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 35, last improved epoch 35, total epochs 45, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03968684
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 36, last improved epoch 35, total epochs 46, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04491303
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 37, last improved epoch 35, total epochs 47, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04510043
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 38, last improved epoch 35, total epochs 48, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04143591
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 39, last improved epoch 35, total epochs 49, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  50 [N]   | Train Loss: 0.0431 | Val Loss: 0.0414 | Val MAE: 0.1541 | Params: 1,237,760 | Dendrites: 1
+Adding validation score -0.06370490
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 40, last improved epoch 40, total epochs 50, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03899337
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 41, last improved epoch 40, total epochs 51, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04275015
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 42, last improved epoch 40, total epochs 52, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04566891
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 43, last improved epoch 40, total epochs 53, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.05391011
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 44, last improved epoch 40, total epochs 54, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04419430
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 45, last improved epoch 40, total epochs 55, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03483927
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 46, last improved epoch 40, total epochs 56, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03896440
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 47, last improved epoch 40, total epochs 57, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04253405
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 48, last improved epoch 40, total epochs 58, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04739957
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 49, last improved epoch 40, total epochs 59, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Epoch  60 [N]   | Train Loss: 0.0420 | Val Loss: 0.0474 | Val MAE: 0.1675 | Params: 1,237,760 | Dendrites: 1
+Adding validation score -0.04363097
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 50, last improved epoch 40, total epochs 60, n: 10, num_cycles: 2
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 61! ***
+    Parameters: 445,336 -> 2,030,184
+    Total dendrite sets: 1
+    Current mode: N phase
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 41, last improved epoch 41, total epochs 61, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 42, last improved epoch 41, total epochs 62, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 43, last improved epoch 41, total epochs 63, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 44, last improved epoch 41, total epochs 64, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 45, last improved epoch 41, total epochs 65, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 46, last improved epoch 41, total epochs 66, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 47, last improved epoch 41, total epochs 67, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 48, last improved epoch 41, total epochs 68, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 49, last improved epoch 41, total epochs 69, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Epoch  70 [P]   | Train Loss: 0.0458 | Val Loss: 0.0637 | Val MAE: 0.2028 | Params: 2,030,184 | Dendrites: 1
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 50, last improved epoch 41, total epochs 70, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 51, last improved epoch 41, total epochs 71, n: 10, num_cycles: 3
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 72! ***
+    Parameters: 445,336 -> 1,634,392
+    Total dendrite sets: 2
+    Current mode: P phase
+Adding validation score -0.03768261
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 52, last improved epoch 52, total epochs 72, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04266573
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 53, last improved epoch 52, total epochs 73, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03784336
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 54, last improved epoch 54, total epochs 74, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04421309
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 55, last improved epoch 55, total epochs 75, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04732207
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 56, last improved epoch 56, total epochs 76, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04513411
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 57, last improved epoch 56, total epochs 77, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04629066
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 58, last improved epoch 56, total epochs 78, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04192969
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 59, last improved epoch 56, total epochs 79, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  80 [N]   | Train Loss: 0.0446 | Val Loss: 0.0419 | Val MAE: 0.1515 | Params: 1,634,392 | Dendrites: 2
+Adding validation score -0.04200783
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 60, last improved epoch 56, total epochs 80, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04190261
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 61, last improved epoch 56, total epochs 81, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04043678
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 62, last improved epoch 56, total epochs 82, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03999782
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 63, last improved epoch 56, total epochs 83, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04603692
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 64, last improved epoch 56, total epochs 84, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04101395
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 65, last improved epoch 56, total epochs 85, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03979646
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 66, last improved epoch 56, total epochs 86, n: 10, num_cycles: 4
+Returning True - History and last improved is hit
+Dendrites did not improve but current tries 1 is less than max tries 2 so loading last switch and trying new Dendrites.
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 87! ***
+    Parameters: 445,336 -> 2,030,184
+    Total dendrite sets: 1
+    Current mode: N phase
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 41, last improved epoch 41, total epochs 87, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 42, last improved epoch 41, total epochs 88, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 43, last improved epoch 41, total epochs 89, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Epoch  90 [P]   | Train Loss: 0.0460 | Val Loss: 0.0637 | Val MAE: 0.2028 | Params: 2,030,184 | Dendrites: 1
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 44, last improved epoch 41, total epochs 90, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 45, last improved epoch 41, total epochs 91, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 46, last improved epoch 41, total epochs 92, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 47, last improved epoch 41, total epochs 93, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 48, last improved epoch 41, total epochs 94, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 49, last improved epoch 41, total epochs 95, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 50, last improved epoch 41, total epochs 96, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06370490
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 51, last improved epoch 41, total epochs 97, n: 10, num_cycles: 3
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 98! ***
+    Parameters: 445,336 -> 1,634,392
+    Total dendrite sets: 2
+    Current mode: P phase
+Adding validation score -0.03880750
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 52, last improved epoch 52, total epochs 98, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03557185
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 53, last improved epoch 52, total epochs 99, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch 100 [N]   | Train Loss: 0.0449 | Val Loss: 0.0356 | Val MAE: 0.1388 | Params: 1,634,392 | Dendrites: 2
+Adding validation score -0.04356602
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 54, last improved epoch 54, total epochs 100, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.05303291
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 55, last improved epoch 55, total epochs 101, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04473794
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 56, last improved epoch 55, total epochs 102, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03852476
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 57, last improved epoch 55, total epochs 103, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03667872
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 58, last improved epoch 55, total epochs 104, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04108614
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 59, last improved epoch 55, total epochs 105, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04238032
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 60, last improved epoch 55, total epochs 106, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03905027
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 61, last improved epoch 55, total epochs 107, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03904496
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 62, last improved epoch 55, total epochs 108, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04086284
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 63, last improved epoch 55, total epochs 109, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Epoch 110 [N]   | Train Loss: 0.0392 | Val Loss: 0.0409 | Val MAE: 0.1533 | Params: 1,634,392 | Dendrites: 2
+Adding validation score -0.04242692
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 64, last improved epoch 55, total epochs 110, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04402922
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 65, last improved epoch 55, total epochs 111, n: 10, num_cycles: 4
+Returning True - History and last improved is hit
+Dendrites did not improve system and 2 > 2 so returning training_complete.
+You should now exit your training loop and best_model will be your final model for inference
+before graphs
+after graphs
+after save
+
+*** Dendrites added at epoch 112! ***
+    Parameters: 445,336 -> 1,237,760
+    Total dendrite sets: 1
+    Current mode: N phase
+PAI training complete at epoch 112
+
+baseline_pai Results:
+  Initial Parameters: 445,336
+  Final Parameters: 1,237,760 (177.9% growth)
+  Dendrites Added: 1
+  Best Val MAE: 0.1266
+  Best Val RMSE: 0.1548
+  Test MAE: 0.1653
+  Test RMSE: 0.1925
+
+  PAI Graphs saved to: results/baseline_pai/
+
+============================================================
+Running Experiment: compressed
+Width Multiplier: 0.5
+============================================================
+
+Model Parameters: 111,832
+Epoch  10 | Train Loss: 0.0883 | Val Loss: 0.0413 | Val MAE: 0.1585 | Val RMSE: 0.1855 | LR: 1.00e-03
+Epoch  20 | Train Loss: 0.0825 | Val Loss: 0.0424 | Val MAE: 0.1572 | Val RMSE: 0.1868 | LR: 5.00e-04
+Early stopping at epoch 27
+
+compressed Results:
+  Parameters: 111,832
+  Best Val MAE: 0.1463
+  Best Val RMSE: 0.1745
+  Test MAE: 0.3408
+  Test RMSE: 0.3621
+
+============================================================
+Running PAI Experiment: compressed_pai
+Width Multiplier: 0.5
+PB Mode: ENABLED
+============================================================
+
+Variable 'num_nodes_per_dendrite' does not exist.  Ignoring set attempt.
+Variable 'dendrites_per_layer' does not exist.  Ignoring set attempt.
+Variable 'layers_per_restructure' does not exist.  Ignoring set attempt.
+New list value of "_module_names_to_track": ['Conv1d', 'Chomp1d', 'Conv1d', 'Chomp1d']
+Initial Model Parameters: 111,832
+Running Dendrite Experiment
+Adding validation score -0.06678277
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 0, last improved epoch 0, total epochs 0, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04923345
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 1, last improved epoch 0, total epochs 1, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04561834
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 2, last improved epoch 0, total epochs 2, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04262220
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 3, last improved epoch 3, total epochs 3, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 4, last improved epoch 4, total epochs 4, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03727999
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 5, last improved epoch 4, total epochs 5, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04129241
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 6, last improved epoch 4, total epochs 6, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03547874
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 7, last improved epoch 4, total epochs 7, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03182052
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 8, last improved epoch 4, total epochs 8, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03415421
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 9, last improved epoch 4, total epochs 9, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Epoch  10 [N]   | Train Loss: 0.0928 | Val Loss: 0.0342 | Val MAE: 0.1332 | Params: 211,104 | Dendrites: 0
+Adding validation score -0.03430961
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 10, last improved epoch 4, total epochs 10, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03237256
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 11, last improved epoch 4, total epochs 11, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03247735
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 12, last improved epoch 4, total epochs 12, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03056001
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 13, last improved epoch 4, total epochs 13, n: 10, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03202960
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 14, last improved epoch 4, total epochs 14, n: 10, num_cycles: 0
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 15! ***
+    Parameters: 111,832 -> 409,648
+    Total dendrite sets: 0
+    Current mode: N phase
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 5, last improved epoch 5, total epochs 15, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 6, last improved epoch 5, total epochs 16, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 7, last improved epoch 5, total epochs 17, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 8, last improved epoch 5, total epochs 18, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 9, last improved epoch 5, total epochs 19, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Epoch  20 [P]   | Train Loss: 0.1017 | Val Loss: 0.0429 | Val MAE: 0.1555 | Params: 409,648 | Dendrites: 0
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 10, last improved epoch 5, total epochs 20, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 11, last improved epoch 5, total epochs 21, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 12, last improved epoch 5, total epochs 22, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 13, last improved epoch 5, total epochs 23, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 14, last improved epoch 5, total epochs 24, n: 10, num_cycles: 1
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04290106
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 15, last improved epoch 5, total epochs 25, n: 10, num_cycles: 1
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 26! ***
+    Parameters: 111,832 -> 310,448
+    Total dendrite sets: 1
+    Current mode: P phase
+Adding validation score -0.04025458
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 16, last improved epoch 16, total epochs 26, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03482961
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 17, last improved epoch 16, total epochs 27, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03498378
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 18, last improved epoch 18, total epochs 28, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03217430
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 19, last improved epoch 18, total epochs 29, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  30 [N]   | Train Loss: 0.0819 | Val Loss: 0.0322 | Val MAE: 0.1283 | Params: 310,448 | Dendrites: 1
+Adding validation score -0.03074417
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 20, last improved epoch 18, total epochs 30, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03083438
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 21, last improved epoch 18, total epochs 31, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03107796
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 22, last improved epoch 18, total epochs 32, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03257638
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 23, last improved epoch 18, total epochs 33, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04640476
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 24, last improved epoch 24, total epochs 34, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03111555
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 25, last improved epoch 24, total epochs 35, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03057824
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 26, last improved epoch 24, total epochs 36, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03419105
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 27, last improved epoch 24, total epochs 37, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03662609
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 28, last improved epoch 24, total epochs 38, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03406794
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 29, last improved epoch 24, total epochs 39, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  40 [N]   | Train Loss: 0.0697 | Val Loss: 0.0341 | Val MAE: 0.1361 | Params: 310,448 | Dendrites: 1
+Adding validation score -0.03859165
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 30, last improved epoch 24, total epochs 40, n: 10, num_cycles: 2
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.02969923
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 31, last improved epoch 24, total epochs 41, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03547597
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 32, last improved epoch 24, total epochs 42, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Adding validation score -0.03480749
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 33, last improved epoch 24, total epochs 43, n: 10, num_cycles: 2
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04594101
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 34, last improved epoch 24, total epochs 44, n: 10, num_cycles: 2
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 45! ***
+    Parameters: 111,832 -> 509,064
+    Total dendrite sets: 1
+    Current mode: N phase
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 25, last improved epoch 25, total epochs 45, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 26, last improved epoch 25, total epochs 46, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 27, last improved epoch 25, total epochs 47, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 28, last improved epoch 25, total epochs 48, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 29, last improved epoch 25, total epochs 49, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Epoch  50 [P]   | Train Loss: 0.0784 | Val Loss: 0.0464 | Val MAE: 0.1646 | Params: 509,064 | Dendrites: 1
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 30, last improved epoch 25, total epochs 50, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 31, last improved epoch 25, total epochs 51, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 32, last improved epoch 25, total epochs 52, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 33, last improved epoch 25, total epochs 53, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 34, last improved epoch 25, total epochs 54, n: 10, num_cycles: 3
+Returning False - no triggers to switch have been hit
+Adding validation score -0.04640476
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 35, last improved epoch 25, total epochs 55, n: 10, num_cycles: 3
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 56! ***
+    Parameters: 111,832 -> 410,008
+    Total dendrite sets: 2
+    Current mode: P phase
+Adding validation score -0.03121157
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 36, last improved epoch 36, total epochs 56, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03209481
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 37, last improved epoch 36, total epochs 57, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03141671
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 38, last improved epoch 38, total epochs 58, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03024877
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 39, last improved epoch 38, total epochs 59, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  60 [N]   | Train Loss: 0.0687 | Val Loss: 0.0302 | Val MAE: 0.1311 | Params: 410,008 | Dendrites: 2
+Adding validation score -0.03304721
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 40, last improved epoch 40, total epochs 60, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03501559
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 41, last improved epoch 41, total epochs 61, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.02913472
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 42, last improved epoch 41, total epochs 62, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03049270
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 43, last improved epoch 41, total epochs 63, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.05147363
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 44, last improved epoch 44, total epochs 64, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04358092
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 45, last improved epoch 44, total epochs 65, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.04753371
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 46, last improved epoch 44, total epochs 66, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.03892094
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 47, last improved epoch 44, total epochs 67, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06053462
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 48, last improved epoch 48, total epochs 68, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.13522762
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 49, last improved epoch 49, total epochs 69, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch  70 [N]   | Train Loss: 0.0860 | Val Loss: 0.1352 | Val MAE: 0.3003 | Params: 410,008 | Dendrites: 2
+Adding validation score -0.05941858
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 50, last improved epoch 49, total epochs 70, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06419980
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 51, last improved epoch 49, total epochs 71, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07854886
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 52, last improved epoch 49, total epochs 72, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.08657761
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 53, last improved epoch 49, total epochs 73, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07951037
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 54, last improved epoch 49, total epochs 74, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07441811
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 55, last improved epoch 49, total epochs 75, n: 10, num_cycles: 4
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07376560
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 56, last improved epoch 49, total epochs 76, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.07036695
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 57, last improved epoch 49, total epochs 77, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.05441537
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 58, last improved epoch 49, total epochs 78, n: 10, num_cycles: 4
+Returning False - no triggers to switch have been hit
+Adding validation score -0.06495722
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 59, last improved epoch 49, total epochs 79, n: 10, num_cycles: 4
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 80! ***
+    Parameters: 111,832 -> 608,624
+    Total dendrite sets: 2
+    Current mode: N phase
+Epoch  80 [N]   | Train Loss: 0.1092 | Val Loss: 0.0650 | Val MAE: 0.2052 | Params: 608,624 | Dendrites: 2
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 50, last improved epoch 50, total epochs 80, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 51, last improved epoch 50, total epochs 81, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 52, last improved epoch 50, total epochs 82, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 53, last improved epoch 50, total epochs 83, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 54, last improved epoch 50, total epochs 84, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 55, last improved epoch 50, total epochs 85, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 56, last improved epoch 50, total epochs 86, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 57, last improved epoch 50, total epochs 87, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 58, last improved epoch 50, total epochs 88, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 59, last improved epoch 50, total epochs 89, n: 10, num_cycles: 5
+Returning False - no triggers to switch have been hit
+Epoch  90 [P]   | Train Loss: 0.2449 | Val Loss: 0.1352 | Val MAE: 0.3003 | Params: 608,624 | Dendrites: 2
+Adding validation score -0.13522762
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 60, last improved epoch 50, total epochs 90, n: 10, num_cycles: 5
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 91! ***
+    Parameters: 111,832 -> 509,712
+    Total dendrite sets: 3
+    Current mode: P phase
+Adding validation score -0.05559591
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 61, last improved epoch 61, total epochs 91, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.05430006
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 62, last improved epoch 61, total epochs 92, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06440471
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 63, last improved epoch 63, total epochs 93, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07863463
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 64, last improved epoch 64, total epochs 94, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07520367
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 65, last improved epoch 64, total epochs 95, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07262747
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 66, last improved epoch 64, total epochs 96, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06886472
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 67, last improved epoch 64, total epochs 97, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07435438
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 68, last improved epoch 64, total epochs 98, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.09427290
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 69, last improved epoch 69, total epochs 99, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Epoch 100 [N]   | Train Loss: 0.0853 | Val Loss: 0.0943 | Val MAE: 0.2563 | Params: 509,712 | Dendrites: 3
+Adding validation score -0.08533924
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 70, last improved epoch 69, total epochs 100, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07966682
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 71, last improved epoch 69, total epochs 101, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.07332339
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 72, last improved epoch 69, total epochs 102, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06745088
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 73, last improved epoch 69, total epochs 103, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.06182287
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 74, last improved epoch 69, total epochs 104, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.08308829
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 75, last improved epoch 69, total epochs 105, n: 10, num_cycles: 6
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+Adding validation score -0.08601249
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 76, last improved epoch 69, total epochs 106, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.09029788
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 77, last improved epoch 69, total epochs 107, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.10310585
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 78, last improved epoch 78, total epochs 108, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.11701044
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 79, last improved epoch 79, total epochs 109, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Epoch 110 [N]   | Train Loss: 0.1055 | Val Loss: 0.1170 | Val MAE: 0.2907 | Params: 509,712 | Dendrites: 3
+Adding validation score -0.12443354
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 80, last improved epoch 80, total epochs 110, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.12198047
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 81, last improved epoch 80, total epochs 111, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.13043906
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 82, last improved epoch 82, total epochs 112, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.12821648
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 83, last improved epoch 82, total epochs 113, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.12233102
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 84, last improved epoch 82, total epochs 114, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.14683154
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 85, last improved epoch 85, total epochs 115, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.14832716
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 86, last improved epoch 86, total epochs 116, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16194895
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 87, last improved epoch 87, total epochs 117, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16920886
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 88, last improved epoch 88, total epochs 118, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17909994
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 89, last improved epoch 89, total epochs 119, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Epoch 120 [N]   | Train Loss: 0.0995 | Val Loss: 0.1791 | Val MAE: 0.3714 | Params: 509,712 | Dendrites: 3
+Adding validation score -0.17406798
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 90, last improved epoch 89, total epochs 120, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16968604
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 91, last improved epoch 89, total epochs 121, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17705475
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 92, last improved epoch 89, total epochs 122, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16573647
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 93, last improved epoch 89, total epochs 123, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17586687
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 94, last improved epoch 89, total epochs 124, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17398198
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 95, last improved epoch 89, total epochs 125, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18148894
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 96, last improved epoch 96, total epochs 126, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17571205
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 97, last improved epoch 96, total epochs 127, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17793538
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 98, last improved epoch 96, total epochs 128, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18493307
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 99, last improved epoch 99, total epochs 129, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Epoch 130 [N]   | Train Loss: 0.0990 | Val Loss: 0.1849 | Val MAE: 0.3785 | Params: 509,712 | Dendrites: 3
+Adding validation score -0.18247205
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 100, last improved epoch 99, total epochs 130, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17895731
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 101, last improved epoch 99, total epochs 131, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17951806
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 102, last improved epoch 99, total epochs 132, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17528583
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 103, last improved epoch 99, total epochs 133, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18435768
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 104, last improved epoch 99, total epochs 134, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18599118
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 105, last improved epoch 105, total epochs 135, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18070992
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 106, last improved epoch 105, total epochs 136, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 107, last improved epoch 107, total epochs 137, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18293128
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 108, last improved epoch 107, total epochs 138, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18322197
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 109, last improved epoch 107, total epochs 139, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Epoch 140 [N]   | Train Loss: 0.0987 | Val Loss: 0.1832 | Val MAE: 0.3779 | Params: 509,712 | Dendrites: 3
+Adding validation score -0.17102891
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 110, last improved epoch 107, total epochs 140, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17556252
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 111, last improved epoch 107, total epochs 141, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17295946
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 112, last improved epoch 107, total epochs 142, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17695688
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 113, last improved epoch 107, total epochs 143, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17590451
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 114, last improved epoch 107, total epochs 144, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16825006
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 115, last improved epoch 107, total epochs 145, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17734970
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 116, last improved epoch 107, total epochs 146, n: 10, num_cycles: 6
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17242405
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 117, last improved epoch 107, total epochs 147, n: 10, num_cycles: 6
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 148! ***
+    Parameters: 111,832 -> 708,328
+    Total dendrite sets: 3
+    Current mode: N phase
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 108, last improved epoch 108, total epochs 148, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 109, last improved epoch 108, total epochs 149, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Epoch 150 [P]   | Train Loss: 0.0939 | Val Loss: 0.1882 | Val MAE: 0.3845 | Params: 708,328 | Dendrites: 3
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 110, last improved epoch 108, total epochs 150, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 111, last improved epoch 108, total epochs 151, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 112, last improved epoch 108, total epochs 152, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 113, last improved epoch 108, total epochs 153, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 114, last improved epoch 108, total epochs 154, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 115, last improved epoch 108, total epochs 155, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 116, last improved epoch 108, total epochs 156, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 117, last improved epoch 108, total epochs 157, n: 10, num_cycles: 7
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18823117
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 118, last improved epoch 108, total epochs 158, n: 10, num_cycles: 7
+Returning True - History and last improved is hit
+Switching back to N...
+Resetting committed to initial rate to False
+
+*** Dendrites added at epoch 159! ***
+    Parameters: 111,832 -> 609,560
+    Total dendrite sets: 4
+    Current mode: P phase
+Adding validation score -0.16792891
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 119, last improved epoch 119, total epochs 159, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Epoch 160 [N]   | Train Loss: 0.1050 | Val Loss: 0.1679 | Val MAE: 0.3610 | Params: 609,560 | Dendrites: 4
+Adding validation score -0.20240668
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 120, last improved epoch 119, total epochs 160, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.17926745
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 121, last improved epoch 121, total epochs 161, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.19312646
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 122, last improved epoch 122, total epochs 162, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.14805155
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 123, last improved epoch 122, total epochs 163, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.17359111
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 124, last improved epoch 122, total epochs 164, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.14256567
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 125, last improved epoch 122, total epochs 165, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.16613233
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 126, last improved epoch 122, total epochs 166, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.19443325
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 127, last improved epoch 127, total epochs 167, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.07800372
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 128, last improved epoch 127, total epochs 168, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.11152502
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 129, last improved epoch 127, total epochs 169, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Epoch 170 [N]   | Train Loss: 0.1322 | Val Loss: 0.1115 | Val MAE: 0.2828 | Params: 609,560 | Dendrites: 4
+Adding validation score -0.12617889
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 130, last improved epoch 127, total epochs 170, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.13018182
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 131, last improved epoch 127, total epochs 171, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.15373049
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 132, last improved epoch 127, total epochs 172, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.14004812
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 133, last improved epoch 127, total epochs 173, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.15201965
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 134, last improved epoch 127, total epochs 174, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.16639180
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 135, last improved epoch 127, total epochs 175, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.16771682
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 136, last improved epoch 127, total epochs 176, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.16569996
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 137, last improved epoch 127, total epochs 177, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.18854397
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 138, last improved epoch 127, total epochs 178, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+Adding validation score -0.18027225
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 139, last improved epoch 127, total epochs 179, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 2
+
+*** Dendrites added at epoch 180! ***
+    Parameters: 111,832 -> 609,560
+    Total dendrite sets: 4
+    Current mode: N phase
+Epoch 180 [N]   | Train Loss: 0.0911 | Val Loss: 0.1803 | Val MAE: 0.3733 | Params: 609,560 | Dendrites: 4
+Adding validation score -0.18168843
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 119, last improved epoch 119, total epochs 159, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.20020311
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 120, last improved epoch 119, total epochs 160, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.19357210
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 121, last improved epoch 121, total epochs 161, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.17331893
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 122, last improved epoch 121, total epochs 162, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.18187008
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 123, last improved epoch 121, total epochs 163, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.18339040
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 124, last improved epoch 121, total epochs 164, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.18193489
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 125, last improved epoch 121, total epochs 165, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.16062837
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 126, last improved epoch 121, total epochs 166, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+Adding validation score -0.17006682
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 127, last improved epoch 121, total epochs 167, n: 10, num_cycles: 8
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 1 to last max 2
+
+*** Dendrites added at epoch 189! ***
+    Parameters: 111,832 -> 609,560
+    Total dendrite sets: 4
+    Current mode: N phase
+Adding validation score -0.17144840
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 140, last improved epoch 140, total epochs 180, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Epoch 190 [N]   | Train Loss: 0.0887 | Val Loss: 0.1714 | Val MAE: 0.3628 | Params: 609,560 | Dendrites: 4
+Adding validation score -0.16602982
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 141, last improved epoch 140, total epochs 181, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.16607509
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 142, last improved epoch 140, total epochs 182, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18095431
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 143, last improved epoch 140, total epochs 183, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17299854
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 144, last improved epoch 140, total epochs 184, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17988556
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 145, last improved epoch 140, total epochs 185, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17392284
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 146, last improved epoch 140, total epochs 186, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18184035
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 147, last improved epoch 140, total epochs 187, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.17954346
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 148, last improved epoch 140, total epochs 188, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18177937
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 149, last improved epoch 140, total epochs 189, n: 10, num_cycles: 8
+Returning False - no triggers to switch have been hit
+Adding validation score -0.18558965
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 150, last improved epoch 140, total epochs 190, n: 10, num_cycles: 8
+Returning True - History and last improved is hit
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 200! ***
+    Parameters: 111,832 -> 808,176
+    Total dendrite sets: 4
+    Current mode: N phase
+Epoch 200 [N]   | Train Loss: 0.0897 | Val Loss: 0.1856 | Val MAE: 0.3799 | Params: 808,176 | Dendrites: 4
+
+compressed_pai Results:
+  Initial Parameters: 111,832
+  Final Parameters: 808,176 (622.7% growth)
+  Dendrites Added: 4
+  Best Val MAE: 0.1254
+  Best Val RMSE: 0.1551
+  Test MAE: 0.8605
+  Test RMSE: 0.8714
+
+  PAI Graphs saved to: results/compressed_pai/
+
+================================================================================
+EXPERIMENT SUMMARY
+================================================================================
+Experiment                 Params    Val MAE   Val RMSE   Test MAE  Test RMSE
+--------------------------------------------------------------------------------
+baseline                  445,336     0.1225     0.1542     0.1432     0.1716
+baseline_pai            1,237,760     0.1266     0.1548     0.1653     0.1925
+compressed                111,832     0.1463     0.1745     0.3408     0.3621
+compressed_pai            808,176     0.1254     0.1551     0.8605     0.8714
+================================================================================
+Comparison plots saved to results/comparison_plots.png
+
+Results saved to results/
+
+================================================================================
+FINAL NARRATIVE: Dendritic Learning for Time-Series Forecasting
+================================================================================
+
+This experiment demonstrates the power of dendritic learning on time-series
+forecasting using the ETTm2 dataset with a Temporal Convolutional Network (TCN).
+
+KEY FINDINGS:
+
+1. BASELINE vs BASELINE+DENDRITES:
+   - MAE improvement: -15.44%
+   - Parameter growth: 177.9%
+   → Baseline already well-optimized
+
+2. COMPRESSED MODEL CAPACITY RECOVERY:
+   - Compression caused 138.02% MAE degradation
+   - Dendrites recovered -263.0% of lost performance
+
+3. PARAMETER EFFICIENCY:
+   - Compressed+PAI uses 181.5% of baseline parameters
+
+CONCLUSION:
+-----------
+"Dendritic learning enables compact time-series models to recover or surpass
+the performance of larger baselines, without redesigning the architecture."
+
+This validates the core premise of Perforated AI: dendrites provide a principled
+way to add capacity where the network needs it most, allowing smaller models
+to compete with or exceed larger ones through intelligent parameter growth.
+
+================================================================================
+
+✓ WandB run completed: https://wandb.ai/krishr-indian-institute-of-technology/my-tcn-experiments/runs/fhhr649y

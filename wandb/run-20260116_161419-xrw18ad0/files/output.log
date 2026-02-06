@@ -1,0 +1,81 @@
+✓ WandB initialized: ettm2-20260116-161418
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/harshtripathi-indian-institute-of-technology/my-tcn-experiments/runs/xrw18ad0
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Traceback (most recent call last):
+  File "D:\Workspace\TCN\main.py", line 1254, in <module>
+    main()
+    ~~~~^^
+  File "D:\Workspace\TCN\main.py", line 1159, in main
+    results = run_baseline_experiment(
+        args, train_loader, val_loader, test_loader, device,
+        width_multiplier=1.0, experiment_name='baseline', use_wandb=args.use_wandb
+    )
+  File "D:\Workspace\TCN\main.py", line 557, in run_baseline_experiment
+    train_loss, train_mae, train_rmse = train_epoch(
+                                        ~~~~~~~~~~~^
+        model, train_loader, optimizer, criterion, device
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Workspace\TCN\main.py", line 358, in train_epoch
+    output = model(batch_x)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Workspace\TCN\main.py", line 290, in forward
+    tcn_out = self.tcn(x)  # [batch, channels, seq_len]
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Workspace\TCN\main.py", line 227, in forward
+    return self.network(x)
+           ~~~~~~~~~~~~^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\container.py", line 250, in forward
+    input = module(input)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Workspace\TCN\main.py", line 195, in forward
+    out = self.conv2(x)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\nn\modules\conv.py", line 366, in _conv_forward
+    return F.conv1d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Given groups=1, weight of size [32, 32, 3], expected input[32, 5, 96] to have 32 channels, but got 5 channels instead

@@ -1,0 +1,1 @@
+{"columns": ["Experiment", "Params", "Val MAE", "Val RMSE", "Test MAE", "Test RMSE"], "data": [["baseline", 445336, 0.1232859369388408, 0.15443059183278326, 0.1403254825068789, 0.16753808276451268]]}

@@ -1,0 +1,67 @@
+✓ WandB initialized: ettm2-20260116-161817
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/harshtripathi-indian-institute-of-technology/my-tcn-experiments/runs/kjwdxlox
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Traceback (most recent call last):
+  File "D:\Workspace\TCN\main.py", line 1254, in <module>
+    main()
+    ~~~~^^
+  File "D:\Workspace\TCN\main.py", line 1159, in main
+    results = run_baseline_experiment(
+        args, train_loader, val_loader, test_loader, device,
+        width_multiplier=1.0, experiment_name='baseline', use_wandb=args.use_wandb
+    )
+  File "D:\Workspace\TCN\main.py", line 557, in run_baseline_experiment
+    train_loss, train_mae, train_rmse = train_epoch(
+                                        ~~~~~~~~~~~^
+        model, train_loader, optimizer, criterion, device
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Workspace\TCN\main.py", line 365, in train_epoch
+    optimizer.step()
+    ~~~~~~~~~~~~~~^^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\optimizer.py", line 517, in wrapper
+    out = func(*args, **kwargs)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\optimizer.py", line 82, in _use_grad
+    ret = func(*args, **kwargs)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\adam.py", line 247, in step
+    adam(
+    ~~~~^
+        params_with_grad,
+        ^^^^^^^^^^^^^^^^^
+    ...<19 lines>...
+        decoupled_weight_decay=group["decoupled_weight_decay"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\optimizer.py", line 150, in maybe_fallback
+    return func(*args, **kwargs)
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\adam.py", line 953, in adam
+    func(
+    ~~~~^
+        params,
+        ^^^^^^^
+    ...<17 lines>...
+        decoupled_weight_decay=decoupled_weight_decay,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Workspace\TCN\venv\Lib\site-packages\torch\optim\adam.py", line 535, in _single_tensor_adam
+    denom = (exp_avg_sq.sqrt() / bias_correction2_sqrt).add_(eps)
+             ~~~~~~~~~~~~~~~^^
+KeyboardInterrupt

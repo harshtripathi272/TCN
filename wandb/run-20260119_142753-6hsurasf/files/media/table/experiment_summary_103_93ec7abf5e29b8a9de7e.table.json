@@ -1,0 +1,1 @@
+{"columns": ["Experiment", "Params", "Val MAE", "Val RMSE", "Test MAE", "Test RMSE"], "data": [["compressed_pai", 472759, 0.13256624171584003, 0.16143526755652185, 0.17971923204363227, 0.2079375239000434]]}

@@ -1,0 +1,86 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            4n71bz9wpc5s7sj5fttesqtf7f2k2pt0:
+                args:
+                    - --count
+                    - "10"
+                    - --strategy
+                    - balanced
+                codePath: wandb_sweep.py
+                codePathLocal: wandb_sweep.py
+                cpu_count: 48
+                cpu_count_logical: 96
+                cudaVersion: "12.3"
+                disk:
+                    /:
+                        total: "1974218772480"
+                        used: "1662630653952"
+                email: krishr@iitbhilai.ac.in
+                executable: /home/pranshu/miniconda3/bin/python
+                gpu: Quadro RTX 8000
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Turing
+                      cudaCores: 4608
+                      memoryTotal: "51539607552"
+                      name: Quadro RTX 8000
+                      uuid: GPU-37ad13e0-4d65-6cf4-cba0-e543ece4e31e
+                host: SJP-DIT400TR-55L
+                memory:
+                    total: "540632231936"
+                os: Linux-6.2.0-36-generic-x86_64-with-glibc2.35
+                program: /data3/Pranshu/elephant_detection/PyTorch/TCN/wandb_sweep.py
+                python: CPython 3.11.5
+                root: /data3/Pranshu/elephant_detection/PyTorch/TCN
+                startedAt: "2026-01-18T09:53:57.196047Z"
+                writerId: 4n71bz9wpc5s7sj5fttesqtf7f2k2pt0
+        m: []
+        python_version: 3.11.5
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 14
+            "4": 3.11.5
+            "5": 0.23.1
+            "8":
+                - 2
+            "12": 0.23.1
+            "13": linux-x86_64
+batch_size:
+    value: 64
+compressed_width:
+    value: 0.6
+data_dir:
+    value: ETTm2
+epochs:
+    value: 150
+hidden_size:
+    value: 64
+improvement_threshold:
+    value: 0.0017045855142036465
+log_interval:
+    value: 10
+lr:
+    value: 0.0006383926405079303
+max_dendrites:
+    value: 2
+param_budget:
+    value: 400000
+patience:
+    value: 15
+patience_dendrite:
+    value: 8
+pred_len:
+    value: 24
+save_dir:
+    value: results
+seed:
+    value: 42
+seq_len:
+    value: 96

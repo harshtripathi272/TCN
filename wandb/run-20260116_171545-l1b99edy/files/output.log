@@ -1,0 +1,38 @@
+✓ WandB initialized: ettm2-20260116-171544
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/krishr-indian-institute-of-technology/my-tcn-experiments/runs/l1b99edy
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1254, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1159, in main
+    results = run_baseline_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 562, in run_baseline_experiment
+    val_loss, val_mae, val_rmse = validate(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 390, in validate
+    total_loss += loss.item()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1254, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1159, in main
+    results = run_baseline_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 562, in run_baseline_experiment
+    val_loss, val_mae, val_rmse = validate(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 390, in validate
+    total_loss += loss.item()
+KeyboardInterrupt

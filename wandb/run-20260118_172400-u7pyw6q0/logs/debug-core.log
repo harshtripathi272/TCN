@@ -1,0 +1,7 @@
+{"time":"2026-01-18T17:24:00.533517952+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpemlv8oto/port-1533317.txt","pid":1533317,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-01-18T17:24:00.534376827+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":1533317}
+{"time":"2026-01-18T17:24:00.534308489+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-1533317-1533438-1093837421/socket","Net":"unix"}}
+{"time":"2026-01-18T17:24:00.717208983+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-01-18T17:24:00.915111743+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"u7pyw6q0","id":"1(@)"}
+{"time":"2026-01-18T17:24:01.374621286+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"u7pyw6q0","id":"1(@)"}
+{"time":"2026-01-18T21:17:03.918787261+05:30","level":"INFO","msg":"main: received shutdown signal","signal":15}

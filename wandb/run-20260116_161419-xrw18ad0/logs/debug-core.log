@@ -1,0 +1,16 @@
+{"time":"2026-01-16T16:14:19.3151039+05:30","level":"INFO","msg":"main: starting server","port-filename":"C:\\Users\\thebe\\AppData\\Local\\Temp\\tmp5t1v99t2\\port-57704.txt","pid":57704,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-01-16T16:14:19.3191028+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":57704}
+{"time":"2026-01-16T16:14:19.3191028+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"C:\\Users\\thebe\\AppData\\Local\\Temp\\wandb-57704-43748-786954149\\socket","Net":"unix"}}
+{"time":"2026-01-16T16:14:19.3191028+05:30","level":"INFO","msg":"server: accepting connections","addr":{"IP":"127.0.0.1","Port":58517,"Zone":""}}
+{"time":"2026-01-16T16:14:21.4086195+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:21.4696781+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"xrw18ad0","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:21.9847053+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"xrw18ad0","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:23.8784181+05:30","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:23.8784181+05:30","level":"INFO","msg":"connection: closing","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:23.8784181+05:30","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-01-16T16:14:23.8784181+05:30","level":"INFO","msg":"connection: closed successfully","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:23.8790023+05:30","level":"INFO","msg":"server: listener closed","addr":{"Name":"C:\\Users\\thebe\\AppData\\Local\\Temp\\wandb-57704-43748-786954149\\socket","Net":"unix"}}
+{"time":"2026-01-16T16:14:23.8790023+05:30","level":"INFO","msg":"server: listener closed","addr":{"IP":"127.0.0.1","Port":58517,"Zone":""}}
+{"time":"2026-01-16T16:14:26.2394281+05:30","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:26.2394281+05:30","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(127.0.0.1:58519)"}
+{"time":"2026-01-16T16:14:26.2399453+05:30","level":"INFO","msg":"server is closed"}

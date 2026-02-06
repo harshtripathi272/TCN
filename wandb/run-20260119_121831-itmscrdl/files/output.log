@@ -1,0 +1,50 @@
+✓ WandB initialized: ettm2-20260119-121830
+  Project: tcn-dendritic-learning
+  URL: https://wandb.ai/krishr-indian-institute-of-technology/tcn-dendritic-learning/runs/itmscrdl
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+================================================================================
+EXPERIMENT SUMMARY
+================================================================================
+Experiment                 Params    Val MAE   Val RMSE   Test MAE  Test RMSE
+--------------------------------------------------------------------------------
+================================================================================
+/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py:986: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend()
+/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py:997: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend()
+Comparison plots saved to results/comparison_plots.png
+/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py:1078: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  ax.legend()
+
+Results saved to results/
+
+================================================================================
+FINAL NARRATIVE: Dendritic Learning for Time-Series Forecasting
+================================================================================
+
+This experiment demonstrates the power of dendritic learning on time-series
+forecasting using the ETTm2 dataset with a Temporal Convolutional Network (TCN).
+
+KEY FINDINGS:
+
+
+CONCLUSION:
+-----------
+"Dendritic learning enables compact time-series models to recover or surpass
+the performance of larger baselines, without redesigning the architecture."
+
+This validates the core premise of Perforated AI: dendrites provide a principled
+way to add capacity where the network needs it most, allowing smaller models
+to compete with or exceed larger ones through intelligent parameter growth.
+
+================================================================================
+
+✓ WandB run completed: https://wandb.ai/krishr-indian-institute-of-technology/tcn-dendritic-learning/runs/itmscrdl

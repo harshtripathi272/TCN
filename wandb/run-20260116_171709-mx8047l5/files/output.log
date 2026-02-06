@@ -1,0 +1,97 @@
+✓ WandB initialized: ettm2-20260116-171708
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/krishr-indian-institute-of-technology/my-tcn-experiments/runs/mx8047l5
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Epoch  10 | Train Loss: 0.0624 | Val Loss: 0.0343 | Val MAE: 0.1345 | Val RMSE: 0.1660 | LR: 5.00e-04
+Early stopping at epoch 19
+
+baseline Results:
+  Parameters: 445,336
+  Best Val MAE: 0.1271
+  Best Val RMSE: 0.1582
+  Test MAE: 0.1783
+  Test RMSE: 0.2046
+
+============================================================
+Running PAI Experiment: baseline_pai
+Width Multiplier: 1.0
+PB Mode: ENABLED
+============================================================
+
+Variable 'making_graphs' does not exist.  Ignoring set attempt.
+New list value of "_module_names_to_track": ['Conv1d', 'Chomp1d']
+Initial Model Parameters: 445,336
+Running a test of Dendrite Capacity.
+Adding validation score -0.04261359
+Checking PAI switch with mode n, switch mode DOING_SWITCH_EVERY_TIME, epoch 0, last improved epoch 0, total epochs 0, n: 10, num_cycles: 0
+Returning True - switching every time
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1264, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1179, in main
+    results = run_pai_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 771, in run_pai_experiment
+    model, val_loss, val_mae, val_rmse, restructured, training_complete = validate_pai(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 499, in validate_pai
+    model, restructured, training_complete = GPA.pai_tracker.add_validation_score(
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 3283, in add_validation_score
+    GPA.pai_tracker.save_graphs(
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2977, in save_graphs
+    self.generate_accuracy_plots(ax, save_folder, extra_string)
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2473, in generate_accuracy_plots
+    pd1.to_csv(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/core/generic.py", line 3989, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'results/baseline_pai/results'
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1264, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1179, in main
+    results = run_pai_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 771, in run_pai_experiment
+    model, val_loss, val_mae, val_rmse, restructured, training_complete = validate_pai(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 499, in validate_pai
+    model, restructured, training_complete = GPA.pai_tracker.add_validation_score(
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 3283, in add_validation_score
+    GPA.pai_tracker.save_graphs(
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2977, in save_graphs
+    self.generate_accuracy_plots(ax, save_folder, extra_string)
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2473, in generate_accuracy_plots
+    pd1.to_csv(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/core/generic.py", line 3989, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'results/baseline_pai/results'

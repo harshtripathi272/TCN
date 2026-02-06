@@ -1,0 +1,10 @@
+
+============================================================
+Running PAI Experiment: compressed_pai_sweep
+Width Multiplier: 0.5
+PB Mode: ENABLED
+============================================================
+
+Initial Model Parameters: 161,840
+Running Dendrite Experiment
+[34m[1mwandb[0m: Ctrl + C detected. Stopping sweep.

@@ -1,0 +1,58 @@
+# WandB Sweep: Balanced Strategy
+# Goal: Achieve baseline performance with < 400K parameters
+# Focus: Balance between compression and performance
+
+program: wandb_sweep.py
+method: bayes
+metric:
+  name: efficiency_score
+  goal: minimize
+
+parameters:
+  # Model architecture - moderate compression
+  hidden_size:
+    values: [48, 64, 96]
+  compressed_width:
+    values: [0.4, 0.5, 0.6]
+  
+  # Training hyperparameters
+  lr:
+    distribution: log_uniform_values
+    min: 0.0003
+    max: 0.005
+  batch_size:
+    values: [64]
+  
+  # PAI hyperparameters - moderate dendrites
+  max_dendrites:
+    values: [2, 3, 4]
+  patience_dendrite:
+    values: [8, 10]
+  improvement_threshold:
+    distribution: log_uniform_values
+    min: 0.0005
+    max: 0.003
+  
+  # Target param budget
+  param_budget:
+    value: 400000
+  
+  # Fixed parameters
+  seq_len:
+    value: 96
+  pred_len:
+    value: 24
+  epochs:
+    value: 50
+  patience:
+    value: 15
+  seed:
+    value: 42
+  data_dir:
+    value: ETTm2
+  save_dir:
+    value: results
+  log_interval:
+    value: 10
+  strategy:
+    value: balanced

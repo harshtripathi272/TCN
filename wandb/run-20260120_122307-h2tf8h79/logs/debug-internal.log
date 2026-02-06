@@ -1,0 +1,13 @@
+{"time":"2026-01-20T12:23:08.188688713+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-20T12:23:08.659161795+05:30","level":"INFO","msg":"stream: created new stream","id":"h2tf8h79"}
+{"time":"2026-01-20T12:23:08.65953958+05:30","level":"INFO","msg":"handler: started","stream_id":"h2tf8h79"}
+{"time":"2026-01-20T12:23:08.659725723+05:30","level":"INFO","msg":"stream: started","id":"h2tf8h79"}
+{"time":"2026-01-20T12:23:08.659755346+05:30","level":"INFO","msg":"writer: started","stream_id":"h2tf8h79"}
+{"time":"2026-01-20T12:23:08.659762566+05:30","level":"INFO","msg":"sender: started","stream_id":"h2tf8h79"}
+{"time":"2026-01-20T13:19:05.113782862+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/krishr-indian-institute-of-technology/tcn-dendritic-learning/h2tf8h79/file_stream\": dial tcp 35.186.228.49:443: connect: connection timed out"}
+{"time":"2026-01-20T15:10:59.80459311+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-20T15:11:00.28175292+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-01-20T15:11:00.289021994+05:30","level":"INFO","msg":"stream: closing","id":"h2tf8h79"}
+{"time":"2026-01-20T15:11:00.289044508+05:30","level":"INFO","msg":"handler: closed","stream_id":"h2tf8h79"}
+{"time":"2026-01-20T15:11:00.289127643+05:30","level":"INFO","msg":"sender: closed","stream_id":"h2tf8h79"}
+{"time":"2026-01-20T15:11:00.289138105+05:30","level":"INFO","msg":"stream: closed","id":"h2tf8h79"}

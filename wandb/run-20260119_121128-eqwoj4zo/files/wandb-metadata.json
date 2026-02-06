@@ -1,0 +1,45 @@
+{
+  "os":  "Linux-6.2.0-36-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.5",
+  "startedAt":  "2026-01-19T06:41:28.274662Z",
+  "args":  [
+    "--experiments",
+    "baseline_pai",
+    "--use_wandb",
+    "--epochs",
+    "100",
+    "--patience",
+    "20"
+  ],
+  "program":  "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "email":  "krishr@iitbhilai.ac.in",
+  "root":  "/data3/Pranshu/elephant_detection/PyTorch/TCN",
+  "host":  "SJP-DIT400TR-55L",
+  "executable":  "/home/pranshu/miniconda3/bin/python",
+  "cpu_count":  48,
+  "cpu_count_logical":  96,
+  "gpu":  "Quadro RTX 8000",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1974218772480",
+      "used":  "1779117920256"
+    }
+  },
+  "memory":  {
+    "total":  "540632231936"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Quadro RTX 8000",
+      "memoryTotal":  "51539607552",
+      "cudaCores":  4608,
+      "architecture":  "Turing",
+      "uuid":  "GPU-37ad13e0-4d65-6cf4-cba0-e543ece4e31e"
+    }
+  ],
+  "cudaVersion":  "12.3",
+  "writerId":  "9fcpo5bao95mdazmbtn9nbavsml5gs78"
+}

@@ -1,0 +1,16 @@
+{"time":"2026-01-19T14:26:53.465771058+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp6y8zcalb/port-679514.txt","pid":679514,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-01-19T14:26:53.466525418+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":679514}
+{"time":"2026-01-19T14:26:53.466569462+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-679514-679613-2600831709/socket","Net":"unix"}}
+{"time":"2026-01-19T14:26:53.646009105+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-01-19T14:26:53.830063157+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"5h11xdho","id":"1(@)"}
+{"time":"2026-01-19T14:26:54.290474496+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"5h11xdho","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.341725831+05:30","level":"INFO","msg":"handleInformFinish: finish message received","streamId":"5h11xdho","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388603232+05:30","level":"INFO","msg":"handleInformFinish: stream closed","streamId":"5h11xdho","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.38862935+05:30","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388642075+05:30","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388655381+05:30","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388667141+05:30","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-01-19T14:29:45.388697652+05:30","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388705193+05:30","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2026-01-19T14:29:45.388790789+05:30","level":"INFO","msg":"server: listener closed","addr":{"Name":"/tmp/wandb-679514-679613-2600831709/socket","Net":"unix"}}
+{"time":"2026-01-19T14:29:45.388836724+05:30","level":"INFO","msg":"server is closed"}

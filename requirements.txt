@@ -1,0 +1,16 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+
+# Perforated AI - Install from local repository
+# Run: pip install -e PAI_repo
+# perforatedai
+
+# For loading credentials (Perforated Backpropagation license)
+python-dotenv>=1.0.0
+
+# Weights & Biases for experiment tracking and hyperparameter sweeps
+wandb>=0.16.0

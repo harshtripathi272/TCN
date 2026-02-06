@@ -1,0 +1,14 @@
+{"time":"2026-01-16T17:17:09.739014566+05:30","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpczvgw0r6/port-3083890.txt","pid":3083890,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2026-01-16T17:17:09.739736856+05:30","level":"INFO","msg":"server: will exit if parent process dies","ppid":3083890}
+{"time":"2026-01-16T17:17:09.739732609+05:30","level":"INFO","msg":"server: accepting connections","addr":{"Name":"/tmp/wandb-3083890-3083991-2035904443/socket","Net":"unix"}}
+{"time":"2026-01-16T17:17:09.924728273+05:30","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"1(@)"}
+{"time":"2026-01-16T17:17:09.935181541+05:30","level":"INFO","msg":"handleInformInit: received","streamId":"mx8047l5","id":"1(@)"}
+{"time":"2026-01-16T17:17:10.407517604+05:30","level":"INFO","msg":"handleInformInit: stream started","streamId":"mx8047l5","id":"1(@)"}
+{"time":"2026-01-16T17:31:11.977853691+05:30","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"1(@)"}
+{"time":"2026-01-16T17:31:11.977972164+05:30","level":"INFO","msg":"connection: closing","id":"1(@)"}
+{"time":"2026-01-16T17:31:11.9779676+05:30","level":"INFO","msg":"server is shutting down"}
+{"time":"2026-01-16T17:31:11.978039315+05:30","level":"INFO","msg":"connection: closed successfully","id":"1(@)"}
+{"time":"2026-01-16T17:31:11.978303429+05:30","level":"INFO","msg":"server: listener closed","addr":{"Name":"/tmp/wandb-3083890-3083991-2035904443/socket","Net":"unix"}}
+{"time":"2026-01-16T17:31:13.514345274+05:30","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"1(@)"}
+{"time":"2026-01-16T17:31:13.514395174+05:30","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"1(@)"}
+{"time":"2026-01-16T17:31:13.514412529+05:30","level":"INFO","msg":"server is closed"}

@@ -1,0 +1,58 @@
+# WandB Sweep: Minimal Growth Strategy
+# Goal: Limit parameter growth from dendrites
+# Focus: High thresholds to prevent unnecessary dendrite additions
+
+program: wandb_sweep.py
+method: bayes
+metric:
+  name: efficiency_score
+  goal: minimize
+
+parameters:
+  # Model architecture - larger base model
+  hidden_size:
+    values: [64, 96, 128]
+  compressed_width:
+    values: [0.5, 0.6, 0.7]
+  
+  # Training hyperparameters
+  lr:
+    distribution: log_uniform_values
+    min: 0.0003
+    max: 0.003
+  batch_size:
+    values: [32, 64]
+  
+  # PAI hyperparameters - strict dendrite control
+  max_dendrites:
+    values: [1, 2, 3]
+  patience_dendrite:
+    values: [12, 15, 18]
+  improvement_threshold:
+    distribution: log_uniform_values
+    min: 0.002
+    max: 0.01
+  
+  # Target param budget
+  param_budget:
+    value: 400000
+  
+  # Fixed parameters
+  seq_len:
+    value: 96
+  pred_len:
+    value: 24
+  epochs:
+    value: 150
+  patience:
+    value: 15
+  seed:
+    value: 42
+  data_dir:
+    value: ETTm2
+  save_dir:
+    value: results
+  log_interval:
+    value: 10
+  strategy:
+    value: minimal_growth

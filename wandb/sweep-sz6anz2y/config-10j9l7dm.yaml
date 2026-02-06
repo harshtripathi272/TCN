@@ -1,0 +1,34 @@
+wandb_version: 1
+
+batch_size:
+  value: 32
+compressed_width:
+  value: 0.6
+data_dir:
+  value: ETTm2
+epochs:
+  value: 150
+hidden_size:
+  value: 96
+improvement_threshold:
+  value: 0.0026093326081945475
+log_interval:
+  value: 10
+lr:
+  value: 0.0016874144480191274
+max_dendrites:
+  value: 4
+param_budget:
+  value: 400000
+patience:
+  value: 15
+patience_dendrite:
+  value: 12
+pred_len:
+  value: 24
+save_dir:
+  value: results
+seed:
+  value: 42
+seq_len:
+  value: 96

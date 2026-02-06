@@ -1,0 +1,46 @@
+
+============================================================
+Running PAI Experiment: compressed_pai_sweep
+Width Multiplier: 0.4
+PB Mode: ENABLED
+============================================================
+
+Initial Model Parameters: 100,117
+Running Dendrite Experiment
+Adding validation score 0.06245562
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 0, last improved epoch 0, total epochs 0, n: 16, num_cycles: 0
+Returning False - no triggers to switch have been hit
+Traceback (most recent call last):
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/wandb/agents/pyagent.py", line 296, in _run_job
+    self._function()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/wandb_sweep.py", line 247, in train_with_sweep
+    results = run_pai_experiment(
+              ^^^^^^^^^^^^^^^^^^^
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 798, in run_pai_experiment
+    model, val_loss, val_mae, val_rmse, restructured, training_complete = validate_pai(
+                                                                          ^^^^^^^^^^^^^
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 500, in validate_pai
+    model, restructured, training_complete = GPA.pai_tracker.add_validation_score(
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pranshu/elephant_detection/PyTorch/PerforatedAI/perforatedai/tracker_perforatedai.py", line 3334, in add_validation_score
+    GPA.pai_tracker.save_graphs()
+  File "/home/pranshu/elephant_detection/PyTorch/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2977, in save_graphs
+    self.generate_accuracy_plots(ax, save_folder, extra_string)
+  File "/home/pranshu/elephant_detection/PyTorch/PerforatedAI/perforatedai/tracker_perforatedai.py", line 2473, in generate_accuracy_plots
+    pd1.to_csv(
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/core/generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/home/pranshu/miniconda3/lib/python3.11/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'results/sweep_i1cx1c41/compressed_pai_sweep/results/sweep_i1cx1c41'

@@ -1,0 +1,96 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            u30hdhmmudc25f5dburr2jyh73v7ddrb:
+                args:
+                    - --experiments
+                    - baseline
+                    - baseline_pai
+                    - compressed
+                    - compressed_pai
+                    - --epochs
+                    - "150"
+                    - --use_wandb
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 48
+                cpu_count_logical: 96
+                cudaVersion: "12.3"
+                disk:
+                    /:
+                        total: "1974218772480"
+                        used: "1770249424896"
+                email: krishr@iitbhilai.ac.in
+                executable: /home/pranshu/miniconda3/envs/perforated-nlp/bin/python
+                gpu: Quadro RTX 8000
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Turing
+                      cudaCores: 4608
+                      memoryTotal: "51539607552"
+                      name: Quadro RTX 8000
+                      uuid: GPU-37ad13e0-4d65-6cf4-cba0-e543ece4e31e
+                host: SJP-DIT400TR-55L
+                memory:
+                    total: "540632231936"
+                os: Linux-6.2.0-36-generic-x86_64-with-glibc2.35
+                program: /data3/Pranshu/elephant_detection/PyTorch/TCN/main.py
+                python: CPython 3.10.19
+                root: /data3/Pranshu/elephant_detection/PyTorch/TCN
+                startedAt: "2026-01-20T06:53:07.927349Z"
+                writerId: u30hdhmmudc25f5dburr2jyh73v7ddrb
+        m: []
+        python_version: 3.10.19
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+                - 62
+            "4": 3.10.19
+            "5": 0.23.1
+            "8":
+                - 2
+            "12": 0.23.1
+            "13": linux-x86_64
+batch_size:
+    value: 32
+compressed_width:
+    value: 0.6
+current_experiment:
+    value: compressed_pai
+device:
+    value: cuda
+epochs:
+    value: 150
+hidden_size:
+    value: 64
+improvement_threshold:
+    value: 0.001
+lr:
+    value: 0.0001
+max_dendrites:
+    value: 2
+num_channels:
+    value:
+        - 32
+        - 64
+        - 64
+patience:
+    value: 10
+patience_dendrite:
+    value: 8
+pb_available:
+    value: true
+pred_len:
+    value: 24
+seed:
+    value: 42
+seq_len:
+    value: 96

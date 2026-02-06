@@ -1,0 +1,132 @@
+✓ WandB initialized: ettm2-20260116-173635
+  Project: my-tcn-experiments
+  URL: https://wandb.ai/krishr-indian-institute-of-technology/my-tcn-experiments/runs/kyc35235
+
+Loading ETTm2 dataset...
+Dataset size: 57600 samples
+Features: ['ex_1', 'ex_2', 'ex_3', 'ex_4']
+Sequence length: 96, Prediction length: 24
+Train samples: 40201
+Val samples: 5640
+Test samples: 11402
+
+============================================================
+Running Experiment: baseline
+Width Multiplier: 1.0
+============================================================
+
+Model Parameters: 445,336
+Epoch  10 | Train Loss: 0.0615 | Val Loss: 0.0328 | Val MAE: 0.1309 | Val RMSE: 0.1618 | LR: 1.00e-03
+Epoch  20 | Train Loss: 0.0529 | Val Loss: 0.0352 | Val MAE: 0.1350 | Val RMSE: 0.1668 | LR: 2.50e-04
+Early stopping at epoch 20
+
+baseline Results:
+  Parameters: 445,336
+  Best Val MAE: 0.1254
+  Best Val RMSE: 0.1564
+  Test MAE: 0.1525
+  Test RMSE: 0.1789
+
+============================================================
+Running PAI Experiment: baseline_pai
+Width Multiplier: 1.0
+PB Mode: ENABLED
+============================================================
+
+Variable 'making_graphs' does not exist.  Ignoring set attempt.
+New list value of "_module_names_to_track": ['Conv1d', 'Chomp1d']
+Initial Model Parameters: 445,336
+Running a test of Dendrite Capacity.
+Adding validation score -0.06014472
+Checking PAI switch with mode n, switch mode DOING_SWITCH_EVERY_TIME, epoch 0, last improved epoch 0, total epochs 0, n: 10, num_cycles: 0
+Returning True - switching every time
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 1! ***
+    Parameters: 445,336 -> 1,633,792
+    Total dendrite sets: 0
+    Current mode: N phase
+Adding validation score -0.06014472
+Checking PAI switch with mode p, switch mode DOING_SWITCH_EVERY_TIME, epoch 1, last improved epoch 1, total epochs 1, n: 10, num_cycles: 1
+Returning True - switching every time
+Switching back to N...
+Resetting committed to initial rate to False
+Saving model before starting normal training to retain PBNodes regardless of next N Phase results
+
+*** Dendrites added at epoch 2! ***
+    Parameters: 445,336 -> 1,237,760
+    Total dendrite sets: 1
+    Current mode: P phase
+Adding validation score -0.04782585
+Checking PAI switch with mode n, switch mode DOING_SWITCH_EVERY_TIME, epoch 2, last improved epoch 2, total epochs 2, n: 10, num_cycles: 2
+Returning True - switching every time
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 3! ***
+    Parameters: 445,336 -> 2,030,184
+    Total dendrite sets: 1
+    Current mode: N phase
+Adding validation score -0.04782585
+Checking PAI switch with mode p, switch mode DOING_SWITCH_EVERY_TIME, epoch 3, last improved epoch 3, total epochs 3, n: 10, num_cycles: 3
+Returning True - switching every time
+Switching back to N...
+Resetting committed to initial rate to False
+Saving model before starting normal training to retain PBNodes regardless of next N Phase results
+
+*** Dendrites added at epoch 4! ***
+    Parameters: 445,336 -> 1,634,392
+    Total dendrite sets: 2
+    Current mode: P phase
+Adding validation score -0.03406018
+Checking PAI switch with mode n, switch mode DOING_SWITCH_EVERY_TIME, epoch 4, last improved epoch 4, total epochs 4, n: 10, num_cycles: 4
+Returning True - switching every time
+Importing best Model for switch to PA...
+
+*** Dendrites added at epoch 5! ***
+    Parameters: 445,336 -> 2,426,816
+    Total dendrite sets: 2
+    Current mode: N phase
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1329, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1244, in main
+    results = run_pai_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 761, in run_pai_experiment
+    train_loss, train_mae, train_rmse = train_epoch_pai(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 425, in train_epoch_pai
+    output = model(batch_x)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 300, in forward
+    out = self.fc2(out)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/modules_perforatedai.py", line 613, in forward
+    continue
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1329, in <module>
+    main()
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 1244, in main
+    results = run_pai_experiment(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 761, in run_pai_experiment
+    train_loss, train_mae, train_rmse = train_epoch_pai(
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 425, in train_epoch_pai
+    output = model(batch_x)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data3/Pranshu/elephant_detection/PyTorch/TCN/main.py", line 300, in forward
+    out = self.fc2(out)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pranshu/miniconda3/envs/perforated-nlp/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data3/Pranshu/elephant_detection/tft/PerforatedAI/perforatedai/modules_perforatedai.py", line 613, in forward
+    continue
+KeyboardInterrupt

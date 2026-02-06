@@ -1,0 +1,58 @@
+# WandB Sweep: Aggressive Compression Strategy
+# Goal: Achieve baseline performance with < 250K parameters
+# Focus: Smaller base model + minimal dendrite additions
+
+program: wandb_sweep.py
+method: bayes
+metric:
+  name: efficiency_score
+  goal: minimize
+
+parameters:
+  # Model architecture - aggressive compression
+  hidden_size:
+    values: [32, 48, 64]
+  compressed_width:
+    values: [0.3, 0.35, 0.4, 0.45]
+  
+  # Training hyperparameters
+  lr:
+    distribution: log_uniform_values
+    min: 0.0005
+    max: 0.005
+  batch_size:
+    values: [32, 64]
+  
+  # PAI hyperparameters - minimal dendrites
+  max_dendrites:
+    values: [1, 2]
+  patience_dendrite:
+    values: [10, 12, 15]
+  improvement_threshold:
+    distribution: log_uniform_values
+    min: 0.001
+    max: 0.005
+  
+  # Target param budget
+  param_budget:
+    value: 250000
+  
+  # Fixed parameters
+  seq_len:
+    value: 96
+  pred_len:
+    value: 24
+  epochs:
+    value: 150
+  patience:
+    value: 15
+  seed:
+    value: 42
+  data_dir:
+    value: ETTm2
+  save_dir:
+    value: results
+  log_interval:
+    value: 10
+  strategy:
+    value: aggressive
