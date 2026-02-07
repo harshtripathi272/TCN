@@ -1,0 +1,21 @@
+wandb_version: 1
+
+batch_size:
+  value: 64
+epochs:
+  value: 200
+experiment_type:
+  value: baseline
+hidden_size:
+  value: 48
+lr:
+  value: 0.001
+num_channels:
+  value:
+  - 32
+  - 64
+  - 64
+patience:
+  value: 10
+width_multiplier:
+  value: 1

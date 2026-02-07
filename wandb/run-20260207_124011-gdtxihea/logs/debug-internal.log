@@ -1,0 +1,12 @@
+{"time":"2026-02-07T12:40:13.8506942+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-07T12:40:14.4160269+05:30","level":"INFO","msg":"stream: created new stream","id":"gdtxihea"}
+{"time":"2026-02-07T12:40:14.4160269+05:30","level":"INFO","msg":"handler: started","stream_id":"gdtxihea"}
+{"time":"2026-02-07T12:40:14.4186719+05:30","level":"INFO","msg":"stream: started","id":"gdtxihea"}
+{"time":"2026-02-07T12:40:14.4186719+05:30","level":"INFO","msg":"sender: started","stream_id":"gdtxihea"}
+{"time":"2026-02-07T12:40:14.4186719+05:30","level":"INFO","msg":"writer: started","stream_id":"gdtxihea"}
+{"time":"2026-02-07T13:29:01.2583545+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-07T13:29:01.586851+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-07T13:29:01.59329+05:30","level":"INFO","msg":"stream: closing","id":"gdtxihea"}
+{"time":"2026-02-07T13:29:01.59329+05:30","level":"INFO","msg":"handler: closed","stream_id":"gdtxihea"}
+{"time":"2026-02-07T13:29:01.5965032+05:30","level":"INFO","msg":"sender: closed","stream_id":"gdtxihea"}
+{"time":"2026-02-07T13:29:01.5965032+05:30","level":"INFO","msg":"stream: closed","id":"gdtxihea"}

@@ -1,0 +1,21 @@
+
+========================================
+Running Sweep: baseline
+Params: LR=0.0005, BS=16, Hidden=96
+========================================
+
+============================================================
+Running Experiment: baseline_sweep
+Width Multiplier: 1
+============================================================
+
+Model Parameters: 644,936
+Epoch  20 | Train Loss: 0.0387 | Val Loss: 0.0289 | Val MAE: 0.1203 | Val RMSE: 0.1430 | LR: 1.25e-04
+Early stopping at epoch 27
+
+baseline_sweep Results:
+  Parameters: 644,936
+  Best Val MAE: 0.1157
+  Best Val RMSE: 0.1371
+  Test MAE: 0.1421
+  Test RMSE: 0.1655

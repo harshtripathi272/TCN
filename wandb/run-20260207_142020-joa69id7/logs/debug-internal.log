@@ -1,0 +1,12 @@
+{"time":"2026-02-07T14:20:22.5361958+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-07T14:20:24.2398307+05:30","level":"INFO","msg":"stream: created new stream","id":"joa69id7"}
+{"time":"2026-02-07T14:20:24.2398307+05:30","level":"INFO","msg":"handler: started","stream_id":"joa69id7"}
+{"time":"2026-02-07T14:20:24.2441138+05:30","level":"INFO","msg":"stream: started","id":"joa69id7"}
+{"time":"2026-02-07T14:20:24.2441138+05:30","level":"INFO","msg":"writer: started","stream_id":"joa69id7"}
+{"time":"2026-02-07T14:20:24.2441138+05:30","level":"INFO","msg":"sender: started","stream_id":"joa69id7"}
+{"time":"2026-02-07T15:09:32.63781+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-07T15:09:33.1949063+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-07T15:09:33.2131429+05:30","level":"INFO","msg":"stream: closing","id":"joa69id7"}
+{"time":"2026-02-07T15:09:33.2131429+05:30","level":"INFO","msg":"handler: closed","stream_id":"joa69id7"}
+{"time":"2026-02-07T15:09:33.2151963+05:30","level":"INFO","msg":"sender: closed","stream_id":"joa69id7"}
+{"time":"2026-02-07T15:09:33.2151963+05:30","level":"INFO","msg":"stream: closed","id":"joa69id7"}

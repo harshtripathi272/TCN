@@ -4,3 +4,9 @@
 {"time":"2026-02-06T21:37:57.2766315+05:30","level":"INFO","msg":"stream: started","id":"px5sxr1r"}
 {"time":"2026-02-06T21:37:57.2766315+05:30","level":"INFO","msg":"sender: started","stream_id":"px5sxr1r"}
 {"time":"2026-02-06T21:37:57.2772077+05:30","level":"INFO","msg":"writer: started","stream_id":"px5sxr1r"}
+{"time":"2026-02-06T22:22:51.1582738+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-06T22:22:51.807816+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-06T22:22:51.8424524+05:30","level":"INFO","msg":"stream: closing","id":"px5sxr1r"}
+{"time":"2026-02-06T22:22:51.8424524+05:30","level":"INFO","msg":"handler: closed","stream_id":"px5sxr1r"}
+{"time":"2026-02-06T22:22:51.8450494+05:30","level":"INFO","msg":"sender: closed","stream_id":"px5sxr1r"}
+{"time":"2026-02-06T22:22:51.8450494+05:30","level":"INFO","msg":"stream: closed","id":"px5sxr1r"}

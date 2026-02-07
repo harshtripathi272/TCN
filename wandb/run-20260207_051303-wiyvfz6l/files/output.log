@@ -1,0 +1,20 @@
+
+========================================
+Running Sweep: baseline
+Params: LR=0.001, BS=64, Hidden=96
+========================================
+
+============================================================
+Running Experiment: baseline_sweep
+Width Multiplier: 1
+============================================================
+
+Model Parameters: 644,936
+Early stopping at epoch 15
+
+baseline_sweep Results:
+  Parameters: 644,936
+  Best Val MAE: 0.1215
+  Best Val RMSE: 0.1575
+  Test MAE: 0.1300
+  Test RMSE: 0.1625

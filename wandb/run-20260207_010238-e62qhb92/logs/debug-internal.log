@@ -1,0 +1,16 @@
+{"time":"2026-02-07T01:02:40.7194178+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-07T01:02:41.3078616+05:30","level":"INFO","msg":"stream: created new stream","id":"e62qhb92"}
+{"time":"2026-02-07T01:02:41.3078616+05:30","level":"INFO","msg":"handler: started","stream_id":"e62qhb92"}
+{"time":"2026-02-07T01:02:41.3109938+05:30","level":"INFO","msg":"stream: started","id":"e62qhb92"}
+{"time":"2026-02-07T01:02:41.3121735+05:30","level":"INFO","msg":"sender: started","stream_id":"e62qhb92"}
+{"time":"2026-02-07T01:02:41.3121735+05:30","level":"INFO","msg":"writer: started","stream_id":"e62qhb92"}
+{"time":"2026-02-07T01:04:57.1837987+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/e62qhb92/file_stream\": read tcp 10.50.17.107:62048->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T01:06:12.1524173+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/e62qhb92/file_stream\": read tcp 10.50.17.107:56436->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T01:13:27.1551823+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/e62qhb92/file_stream\": read tcp 10.50.17.107:64924->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T01:14:27.1621426+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/e62qhb92/file_stream\": read tcp 10.50.17.107:56246->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T01:47:36.316986+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-07T01:47:36.833807+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-07T01:47:36.8441257+05:30","level":"INFO","msg":"stream: closing","id":"e62qhb92"}
+{"time":"2026-02-07T01:47:36.8446335+05:30","level":"INFO","msg":"handler: closed","stream_id":"e62qhb92"}
+{"time":"2026-02-07T01:47:36.8472369+05:30","level":"INFO","msg":"sender: closed","stream_id":"e62qhb92"}
+{"time":"2026-02-07T01:47:36.8472369+05:30","level":"INFO","msg":"stream: closed","id":"e62qhb92"}

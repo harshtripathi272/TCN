@@ -18,3 +18,8 @@ config: {'_wandb': {}}
 2026-02-06 21:37:58,689 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_redirect():2446] Wrapping output streams.
 2026-02-06 21:37:58,689 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_redirect():2469] Redirects installed.
 2026-02-06 21:37:58,697 INFO    Thread-8 (_run_job):97792 [wandb_init.py:init():1084] run started, returning control to user process
+2026-02-06 22:22:48,251 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_finish():2295] finishing run harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/px5sxr1r
+2026-02-06 22:22:48,262 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-02-06 22:22:48,280 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_restore():2476] restore
+2026-02-06 22:22:48,282 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_restore():2482] restore done
+2026-02-06 22:22:51,833 INFO    Thread-8 (_run_job):97792 [wandb_run.py:_footer_sync_info():3870] logging synced files

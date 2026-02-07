@@ -1,0 +1,14 @@
+{"time":"2026-02-07T09:20:44.3204644+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.0"}
+{"time":"2026-02-07T09:20:44.8246743+05:30","level":"INFO","msg":"stream: created new stream","id":"fa3r2yie"}
+{"time":"2026-02-07T09:20:44.8246743+05:30","level":"INFO","msg":"handler: started","stream_id":"fa3r2yie"}
+{"time":"2026-02-07T09:20:44.8263899+05:30","level":"INFO","msg":"stream: started","id":"fa3r2yie"}
+{"time":"2026-02-07T09:20:44.8263899+05:30","level":"INFO","msg":"writer: started","stream_id":"fa3r2yie"}
+{"time":"2026-02-07T09:20:44.8263899+05:30","level":"INFO","msg":"sender: started","stream_id":"fa3r2yie"}
+{"time":"2026-02-07T09:53:00.63411+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/fa3r2yie/file_stream\": read tcp 10.50.17.107:54485->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T09:54:30.661497+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/harshtripathi-indian-institute-of-technology/tcn-dendritic-learning/fa3r2yie/file_stream\": read tcp 10.50.17.107:51524->35.186.228.49:443: wsarecv: An existing connection was forcibly closed by the remote host."}
+{"time":"2026-02-07T10:09:09.3286873+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-07T10:09:09.7397711+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-07T10:09:09.7466896+05:30","level":"INFO","msg":"stream: closing","id":"fa3r2yie"}
+{"time":"2026-02-07T10:09:09.7466896+05:30","level":"INFO","msg":"handler: closed","stream_id":"fa3r2yie"}
+{"time":"2026-02-07T10:09:09.748288+05:30","level":"INFO","msg":"sender: closed","stream_id":"fa3r2yie"}
+{"time":"2026-02-07T10:09:09.748288+05:30","level":"INFO","msg":"stream: closed","id":"fa3r2yie"}
